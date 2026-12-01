@@ -5,6 +5,6 @@
 
 One line pitching Solana for the make.fun Solana One-Liner Open:
 
-> Solana moves money at the speed of a group chat — and like any group chat, it sometimes goes quiet, then answers everything at once.
+> Solana moves money at group-chat speed — and like any group chat, it sometimes goes quiet, then answers everything at once.
 
 `main.ts` (Node 22, stdlib only) writes that single line to `entry.txt`.

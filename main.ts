@@ -5,10 +5,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Solana moves money at the speed of a group chat — and like any group chat, it sometimes goes quiet, then answers everything at once.";
+  "Solana moves money at group-chat speed — and like any group chat, it sometimes goes quiet, then answers everything at once.";
 
-if (LINE.length < 1 || LINE.length > 160) {
-  throw new Error(`entry must be 1-160 characters, got ${LINE.length}`);
+const length = [...LINE].length;
+if (length < 1 || length > 160) {
+  throw new Error(`entry must be 1-160 characters, got ${length}`);
 }
 if (LINE.includes("\n") || LINE.includes("\r")) {
   throw new Error("entry must be a single line");
